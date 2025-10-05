@@ -1,0 +1,43 @@
+/* Fix for Leaflet map tiles loading */
+.leaflet-container {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+.leaflet-tile-pane {
+  filter: none !important;
+}
+
+/* Ensure map container has proper dimensions */
+.leaflet-container .leaflet-control-zoom {
+  margin-left: 13px;
+  margin-top: 13px;
+}
+
+/* Custom marker styles */
+.custom-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.center-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Map popup styles */
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.leaflet-popup-content {
+  margin: 8px 12px;
+  font-family: "Inter", "Roboto", "Helvetica", "Arial", sans-serif;
+}
+
+/* Fix tile loading issues */
+.leaflet-tile {
+  max-width: none !important;
+  max-height: none !important;
+}
